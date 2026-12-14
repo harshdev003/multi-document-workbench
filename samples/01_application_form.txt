@@ -1,0 +1,17 @@
+BUSINESS ACCOUNT ONBOARDING - APPLICATION FORM (SYNTHETIC)
+
+Applicant Name: Ananya R. Kulkarni
+Date of Birth: 14/08/1986
+PAN: ABCPK1234F
+Company Name: Sunrise Agro Exports Pvt Ltd
+Nature of Business: Export of processed agricultural produce
+Registered Address: Plot 14, MIDC Industrial Area, Nashik 422010
+Email: accounts@sunrise-agro.example
+Phone: +91 98220 11223
+Trade Licence Number: TL/NSK/2023/04417
+Licence Expiry Date: 31 March 2027
+Annual Revenue: Rs 4.2 crore
+Requested Loan Amount: INR 75 lakh
+Application Date: 02/12/2026
+
+Declaration: The applicant shall notify the bank of any change in ownership within 30 days.
